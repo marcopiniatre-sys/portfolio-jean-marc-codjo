@@ -686,8 +686,7 @@
         <div class="article-body">
           <div class="article-meta">
             <span class="tag-pill">${a.category}</span>
-            <span>${a.dateDisplay}</span>
-            <span>· ${a.readTime}</span>
+            <span class="article-meta-date">${a.dateDisplay} · ${a.readTime}</span>
           </div>
           <h3><a href="article.html?slug=${encodeURIComponent(a.slug)}">${a.title}</a></h3>
           <p>${a.excerpt}</p>

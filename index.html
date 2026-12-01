@@ -287,7 +287,7 @@
                   height="775"
                 >
               </div>
-              <div class="about-pills" id="about-pills"></div>
+              <div class="about-photo-caption">Marketing &amp; Communication 360° · Stratège SEO</div>
             </div>
 
             <div class="about-text reveal">
@@ -331,7 +331,7 @@
             <span class="section-label">Portfolio &amp; Études de cas</span>
             <h2 class="section-title">Mes Derniers <span class="highlight">Projets</span></h2>
             <p class="section-subtitle" style="margin-top:8px;">
-              Une stratégie globale suivie de bout en bout autour du cas fil rouge <strong>NOXA IT</strong> (5 étapes du cycle de vie projet, de l'audit au ROI) complétée par ma chaîne YouTube monétisée. Utilisez le sommaire interactif ci-dessous ou cliquez sur un projet pour dérouler l'étude de cas complète.
+              De l'audit stratégique au ROI sur le cas fil rouge <strong>NOXA IT</strong> (5 étapes du cycle projet), complété par mon expertise YouTube.
             </p>
           </div>
           <a href="#contact" class="btn-pill btn-pill-green">
@@ -381,15 +381,30 @@
         </div>
 
         <div class="journey-grid">
-          <article class="journey-card reveal">
-            <div class="journey-head">
-              <span class="journey-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-              </span>
-              <h3>Formation</h3>
-            </div>
-            <div class="timeline" id="education-timeline"></div>
-          </article>
+          <div class="journey-left-col">
+            <article class="journey-card reveal">
+              <div class="journey-head">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </span>
+                <h3>Formation</h3>
+              </div>
+              <div class="timeline" id="education-timeline"></div>
+            </article>
+
+            <article class="journey-card reveal">
+              <div class="journey-head">
+                <span class="journey-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <h3>Langues &amp; Mobilité</h3>
+              </div>
+              <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:14px;">
+                Interventions en environnement francophone et international (sur place au Bénin &amp; 100 % à distance).
+              </p>
+              <div class="langs-list" id="langs-list"></div>
+            </article>
+          </div>
 
           <article class="journey-card reveal">
             <div class="journey-head">
@@ -407,14 +422,6 @@
             <span class="highlight">★</span> Certifications &amp; Attestations
           </h3>
           <div class="certs-grid" id="certs-grid"></div>
-
-          <div class="langs-strip">
-            <div>
-              <strong>Langues parlées</strong>
-              <p style="font-size:0.84rem;color:var(--text-secondary);">Communication multilingue en environnement francophone et international</p>
-            </div>
-            <div class="langs-list" id="langs-list"></div>
-          </div>
         </div>
       </div>
     </section>
@@ -439,7 +446,50 @@
       </div>
     </section>
 
-    <!-- 10. CONTACT -->
+    <!-- 10. TÉMOIGNAGES (MASQUABLE VIA data/site.json — AUCUN TÉMOIGNAGE INVENTÉ) -->
+    <section class="section" id="temoignages" style="background: var(--bg-soft);">
+      <div class="container">
+        <div class="section-head centered reveal">
+          <span class="section-label">Témoignages</span>
+          <h2 class="section-title">L'Impact de <span class="highlight">Mon Travail</span></h2>
+        </div>
+        <div id="testimonials-container" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- 11. ARTICLES & RESSOURCES (BLOG) -->
+    <section class="section" id="articles">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <span class="section-label">Articles &amp; Ressources</span>
+            <h2 class="section-title">Mes Derniers <span class="highlight">Articles</span></h2>
+          </div>
+          <a href="#contact" class="btn-pill btn-pill-green">
+            <span>Suggérer un sujet</span>
+            <span class="btn-circle" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="blog-grid" id="blog-grid"></div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ EN ACCORDÉON -->
+    <section class="section-green-wrap" id="faq">
+      <div class="container">
+        <div class="section-green">
+          <div class="section-head centered reveal">
+            <span class="section-label">Questions Fréquentes</span>
+            <h2 class="section-title">Des <span class="highlight">Questions ?</span> Voici les Réponses</h2>
+          </div>
+
+          <div class="faq-list reveal" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. CONTACT (CONVERSION FINALE JUSTE AVANT LE FOOTER) -->
     <section class="section" id="contact">
       <div class="container">
         <div class="contact-grid">
@@ -542,49 +592,6 @@
               <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
             </form>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. TÉMOIGNAGES (MASQUABLE VIA data/site.json — AUCUN TÉMOIGNAGE INVENTÉ) -->
-    <section class="section" id="temoignages" style="background: var(--bg-soft);">
-      <div class="container">
-        <div class="section-head centered reveal">
-          <span class="section-label">Témoignages</span>
-          <h2 class="section-title">L'Impact de <span class="highlight">Mon Travail</span></h2>
-        </div>
-        <div id="testimonials-container" class="reveal"></div>
-      </div>
-    </section>
-
-    <!-- 12. ARTICLES & RESSOURCES (BLOG) -->
-    <section class="section" id="articles">
-      <div class="container">
-        <div class="section-head split reveal">
-          <div>
-            <span class="section-label">Articles &amp; Ressources</span>
-            <h2 class="section-title">Mes Derniers <span class="highlight">Articles</span></h2>
-          </div>
-          <a href="#contact" class="btn-pill btn-pill-green">
-            <span>Suggérer un sujet</span>
-            <span class="btn-circle" aria-hidden="true">→</span>
-          </a>
-        </div>
-
-        <div class="blog-grid" id="blog-grid"></div>
-      </div>
-    </section>
-
-    <!-- 13. FAQ EN ACCORDÉON SUR FOND VERT -->
-    <section class="section-green-wrap" id="faq">
-      <div class="container">
-        <div class="section-green">
-          <div class="section-head centered reveal">
-            <span class="section-label">Questions Fréquentes</span>
-            <h2 class="section-title">Des <span class="highlight">Questions ?</span> Voici les Réponses</h2>
-          </div>
-
-          <div class="faq-list reveal" id="faq-list"></div>
         </div>
       </div>
     </section>

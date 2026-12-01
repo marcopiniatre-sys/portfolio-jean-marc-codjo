@@ -1015,6 +1015,18 @@ button, input, textarea, select {
   object-position: center 8%;
 }
 
+.about-photo-caption {
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(191, 219, 254, 0.24);
+  color: #DBEAFE;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
 .about-pills {
   display: flex;
   flex-wrap: wrap;
@@ -1121,16 +1133,24 @@ button, input, textarea, select {
 
 .stats-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px;
-  margin: 10px 0 8px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 14px 0 6px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(191, 219, 254, 0.18);
 }
 
 .stat-box {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid var(--green-border);
-  border-radius: var(--radius-md);
-  padding: 16px;
+  background: transparent;
+  border: none;
+  border-left: 2px solid rgba(96, 165, 250, 0.45);
+  border-radius: 0;
+  padding: 2px 0 2px 14px;
+}
+
+.stat-box:first-child {
+  border-left: none;
+  padding-left: 0;
 }
 
 .stat-box.is-placeholder {
@@ -1361,19 +1381,31 @@ button, input, textarea, select {
   font-weight: 600;
 }
 
-/* Sommaire interactif du cycle de vie projet */
+/* Sommaire interactif du cycle de vie projet (3x2 sur desktop : zéro coupure ...) */
 .lifecycle-stepper {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  grid-template-columns: 1fr;
   gap: 10px;
+}
+
+@media (min-width: 600px) {
+  .lifecycle-stepper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .lifecycle-stepper {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .lifecycle-step {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   text-align: left;
-  padding: 11px 13px;
+  padding: 12px 14px;
   border-radius: 13px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(191, 219, 254, 0.22);
@@ -1441,20 +1473,15 @@ button, input, textarea, select {
 }
 
 .lifecycle-text strong {
-  font-size: 0.8rem;
+  font-size: 0.84rem;
   font-weight: 800;
-  line-height: 1.2;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.25;
 }
 
 .lifecycle-text small {
-  font-size: 0.7rem;
-  opacity: 0.78;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-size: 0.74rem;
+  opacity: 0.82;
+  line-height: 1.25;
 }
 
 .roadmap-files-bar {
@@ -2574,10 +2601,15 @@ button, input, textarea, select {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  font-size: 0.78rem;
+  justify-content: space-between;
+  gap: 6px 10px;
+  font-size: 0.75rem;
   color: var(--text-secondary);
   font-weight: 600;
+}
+
+.article-meta-date {
+  white-space: nowrap;
 }
 
 .article-card h3 {
@@ -2669,6 +2701,17 @@ button, input, textarea, select {
    ========================================================================== */
 .site-footer {
   margin-top: 48px;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer .brand-mark {
+  background: var(--green);
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .site-footer .brand-mark {
+  background: var(--amber);
+  color: #FFFFFF;
 }
 
 .footer-main {
@@ -3055,7 +3098,14 @@ button, input, textarea, select {
   }
 
   .journey-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: start;
+  }
+
+  .journey-left-col {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
   }
 
   .method-grid {
@@ -3070,26 +3120,57 @@ button, input, textarea, select {
 
 /* Ultra-compact mobile polish (320px–720px) */
 @media (max-width: 719px) {
+  html, body, main, .site-header, .hero, .section, .section-green-wrap {
+    max-width: 100%;
+    overflow-x: clip;
+  }
   .container {
     width: calc(100% - 24px);
   }
+  .section-green {
+    padding: 36px 20px;
+    border-radius: 22px;
+  }
   .btn-pill {
-    font-size: 0.88rem;
-    padding: 7px 7px 7px 16px;
+    font-size: 0.86rem;
+    padding: 7px 7px 7px 14px;
   }
   .btn-pill-outline {
-    padding: 10px 16px;
+    padding: 10px 14px;
   }
   .hero-stage-accent {
-    inset: 10px -6px -10px 6px;
+    inset: 8px 0 -8px 0;
+  }
+  .hero-card-caption-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    font-size: 0.74rem;
+    padding: 8px 12px;
   }
   .hero-ticker-wrap {
-    font-size: 0.92rem;
-    padding: 8px 16px;
+    font-size: 0.88rem;
+    padding: 8px 14px;
     flex-wrap: wrap;
   }
   .hero-card-badges {
     grid-template-columns: 1fr;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .stat-box {
+    border-left: 2px solid rgba(96, 165, 250, 0.45);
+    padding-left: 12px;
+  }
+  .case-roadmap-card {
+    padding: 20px 16px;
+  }
+  .journey-left-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
   }
 }
 

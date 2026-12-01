@@ -295,7 +295,7 @@
     {
       "step": "02",
       "title": "Plan d'Action, Rétro-planning & Budget",
-      "highlighted": true,
+      "highlighted": false,
       "summary": "Transformer la stratégie en feuille de route chiffrée et réaliste.",
       "points": [
         "Découpage opérationnel (QQOQCCP & matrice d'Eisenhower)",
