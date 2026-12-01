@@ -8,7 +8,7 @@
     "cvFiles": {
       "fr": {
         "label": "FR",
-        "path": "public/cv/CV-Jean-Marc-CODJO.pdf?v=9",
+        "path": "public/cv/CV-Jean-Marc-CODJO.pdf?v=10",
         "filename": "CV-Jean-Marc-CODJO.pdf"
       },
       "en": null
@@ -160,7 +160,7 @@
   ],
   "education": [
     {
-      "period": "Août 2026 – En cours",
+      "period": "Août – Nov. 2026",
       "title": "Parcours de spécialisation : Gestion de Projets Marketing 360°",
       "institution": "OIF — Programme D-CLIC",
       "details": "5 séquences, 25 modules, 100 chapitres, 5 missions tutorées & portfolio : audit 360°, plateforme de marque, plan d'action, Gantt, budget, briefs et cahiers des charges, Kanban/Trello, campagnes phygitales, relations publiques, KPIs (CPA, LTV), ROI, dataviz et reporting exécutif."
@@ -208,7 +208,7 @@
     {
       "title": "Gestion de Projets Marketing 360°",
       "issuer": "OIF / Programme D-CLIC",
-      "date": "Août 2026 – En cours",
+      "date": "Nov. 2026",
       "category": "Marketing 360°",
       "code": "",
       "verifyUrl": ""
