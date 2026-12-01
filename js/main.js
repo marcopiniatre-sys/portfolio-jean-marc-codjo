@@ -273,7 +273,10 @@
       const bars = [1, 2, 3].map((n) => `<span class="tool-bar-seg ${n <= segs ? 'is-filled' : ''}"></span>`).join('');
       return `
         <article class="tool-card reveal" style="transition-delay:${(i % 4) * 55}ms;">
-          <span class="tool-logo" style="background:${t.color};" aria-hidden="true">${t.abbr}</span>
+          ${t.logo
+            ? `<span class="tool-logo has-img"><img src="${t.logo}" alt="Logo ${t.name}" loading="lazy" width="36" height="36"></span>`
+            : `<span class="tool-logo" style="background:${t.color};" aria-hidden="true">${t.abbr}</span>`
+          }
           <h3 class="tool-name">${t.name}</h3>
           <span class="tool-cat">${t.category}</span>
           <div class="tool-bars" aria-hidden="true">${bars}</div>

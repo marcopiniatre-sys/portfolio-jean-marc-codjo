@@ -1216,9 +1216,9 @@ button, input, textarea, select {
 }
 
 .tool-logo {
-  width: 56px;
-  height: 56px;
-  border-radius: 18px;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
   background: var(--card-elevated);
   display: inline-flex;
   align-items: center;
@@ -1227,6 +1227,26 @@ button, input, textarea, select {
   font-size: 1rem;
   color: #FFFFFF;
   box-shadow: var(--shadow-sm);
+}
+
+.tool-logo.has-img {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  padding: 11px;
+  box-shadow: 0 6px 16px rgba(15, 44, 89, 0.08);
+  transition: transform 220ms var(--ease), box-shadow 220ms ease;
+}
+
+.tool-card:hover .tool-logo.has-img {
+  transform: scale(1.06);
+  box-shadow: 0 10px 22px rgba(37, 99, 235, 0.16);
+}
+
+.tool-logo.has-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .tool-name {

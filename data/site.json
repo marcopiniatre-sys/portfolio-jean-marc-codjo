@@ -150,18 +150,18 @@
     }
   ],
   "tools": [
-    { "name": "Semrush", "category": "SEO", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "SR", "color": "#2563EB" },
-    { "name": "YourTextGuru", "category": "Sémantique SEO", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "YT", "color": "#1D4ED8" },
-    { "name": "Google Search Console", "category": "Indexation & Data", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "GSC", "color": "#0F2C59" },
-    { "name": "Excel / Google Sheets", "category": "Budget & Pilotage", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "XL", "color": "#1E40AF" },
-    { "name": "Trello", "category": "Gestion Kanban", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "TR", "color": "#0284C7" },
-    { "name": "Microsoft Copilot & IA", "category": "IA Générative", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "AI", "color": "#2563EB" },
-    { "name": "Adobe Photoshop", "category": "Design Visuel", "proposedLevel": "Intermédiaire", "segments": 2, "validated": true, "abbr": "Ps", "color": "#0F2C59" },
-    { "name": "Canva", "category": "Création & Supports", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "Cv", "color": "#0284C7" },
-    { "name": "CapCut", "category": "Montage Vidéo", "proposedLevel": "Intermédiaire", "segments": 2, "validated": true, "abbr": "CC", "color": "#1E293B" },
-    { "name": "Google Ads", "category": "Paid Search", "proposedLevel": "Intermédiaire", "segments": 2, "validated": true, "abbr": "GA", "color": "#1D4ED8" },
-    { "name": "Meta Ads", "category": "Paid Social", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "MA", "color": "#2563EB" },
-    { "name": "Python", "category": "Notions / Bases", "proposedLevel": "Bases", "segments": 1, "validated": true, "abbr": "Py", "color": "#0F2C59" }
+    { "name": "Semrush", "category": "SEO", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "SR", "color": "#2563EB", "logo": "public/images/tools/semrush.svg" },
+    { "name": "YourTextGuru", "category": "Sémantique SEO", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "YT", "color": "#1D4ED8", "logo": "public/images/tools/yourtextguru.png" },
+    { "name": "Google Search Console", "category": "Indexation & Data", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "GSC", "color": "#0F2C59", "logo": "public/images/tools/google-search-console.svg" },
+    { "name": "Excel / Google Sheets", "category": "Budget & Pilotage", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "XL", "color": "#1E40AF", "logo": "public/images/tools/google-sheets.svg" },
+    { "name": "Trello", "category": "Gestion Kanban", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "TR", "color": "#0284C7", "logo": "public/images/tools/trello.svg" },
+    { "name": "Microsoft Copilot & IA", "category": "IA Générative", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "AI", "color": "#2563EB", "logo": "public/images/tools/copilot.png" },
+    { "name": "Adobe Photoshop", "category": "Design Visuel", "proposedLevel": "Intermédiaire", "segments": 2, "validated": true, "abbr": "Ps", "color": "#0F2C59", "logo": "public/images/tools/photoshop.svg" },
+    { "name": "Canva", "category": "Création & Supports", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "Cv", "color": "#0284C7", "logo": "public/images/tools/canva.svg" },
+    { "name": "CapCut", "category": "Montage Vidéo", "proposedLevel": "Intermédiaire", "segments": 2, "validated": true, "abbr": "CC", "color": "#1E293B", "logo": "public/images/tools/capcut.png" },
+    { "name": "Google Ads", "category": "Paid Search", "proposedLevel": "Intermédiaire", "segments": 2, "validated": true, "abbr": "GA", "color": "#1D4ED8", "logo": "public/images/tools/google-ads.svg" },
+    { "name": "Meta Ads", "category": "Paid Social", "proposedLevel": "Avancé", "segments": 3, "validated": true, "abbr": "MA", "color": "#2563EB", "logo": "public/images/tools/meta.svg" },
+    { "name": "Python", "category": "Notions / Bases", "proposedLevel": "Bases", "segments": 1, "validated": true, "abbr": "Py", "color": "#0F2C59", "logo": "public/images/tools/python.svg" }
   ],
   "education": [
     {
