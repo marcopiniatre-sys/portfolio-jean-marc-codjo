@@ -20,7 +20,7 @@
     "initials": "JMC",
     "role": "Chef de Projet Marketing 360° • Stratège SEO & Acquisition",
     "shortRole": "Chef de Projet Marketing 360° & Stratège SEO",
-    "location": "Abomey-Calavi, Bénin (disponible à distance)",
+    "location": "Bénin & À distance",
     "emailParts": {
       "user": "marcopiniatre",
       "domain": "gmail.com"
@@ -68,11 +68,9 @@
       "Développement B2B"
     ],
     "stats": [
-      { "value": "5+", "numeric": 5, "suffix": "+", "label": "Années d'expérience", "placeholder": false },
-      { "value": "5", "numeric": 5, "suffix": "", "label": "Employeurs & clients (Bénin, France)", "placeholder": false },
-      { "value": "7+", "numeric": 7, "suffix": "+", "label": "Certifications validées", "placeholder": false },
-      { "value": "4", "numeric": 4, "suffix": "", "label": "Langues parlées", "placeholder": false },
-      { "value": "6", "numeric": 6, "suffix": "", "label": "Projets réalisés présentés", "placeholder": false }
+      { "value": "5+", "numeric": 5, "suffix": "+", "label": "Années d'expérience digitale", "placeholder": false },
+      { "value": "7+", "numeric": 7, "suffix": "+", "label": "Certifications internationales", "placeholder": false },
+      { "value": "4", "numeric": 4, "suffix": "", "label": "Langues parlées", "placeholder": false }
     ]
   },
   "services": [
@@ -168,7 +166,7 @@
       "period": "Août – Nov. 2026",
       "title": "Parcours de spécialisation : Gestion de Projets Marketing 360°",
       "institution": "OIF — Programme D-CLIC",
-      "details": "5 séquences, 25 modules, 100 chapitres, 5 missions tutorées & portfolio : audit 360°, plateforme de marque, plan d'action, Gantt, budget, briefs et cahiers des charges, Kanban/Trello, campagnes phygitales, relations publiques, KPIs (CPA, LTV), ROI, dataviz et reporting exécutif."
+      "details": "Spécialisation complète en pilotage stratégique et opérationnel : audit 360°, plateforme de marque, plan d'action QQOQCCP, rétro-planning Gantt, budgétisation, cahier des charges, Kanban/Trello, campagnes phygitales, relations publiques, KPIs (CPA, LTV), ROI et reporting exécutif."
     },
     {
       "period": "Juillet 2025",
@@ -339,7 +337,7 @@
     },
     {
       "question": "Travaillez-vous à distance ?",
-      "answer": "Oui. Basé à Abomey-Calavi au Bénin, je travaille régulièrement à distance avec des entreprises, agences et créateurs en Afrique francophone et en Europe — comme lors de mes 2 années de collaboration en télétravail avec SEMJuice (France) ou mes missions d'accompagnement YouTube."
+      "answer": "Oui. Basé au Bénin, je travaille régulièrement à distance avec des entreprises, agences et créateurs en Afrique francophone et en Europe — comme lors de mes 2 années de collaboration en télétravail avec SEMJuice (France) ou mes missions d'accompagnement YouTube."
     },
     {
       "question": "Comment démarre une collaboration ?",

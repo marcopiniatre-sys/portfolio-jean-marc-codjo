@@ -6,7 +6,7 @@
     "date": "2026-11-18",
     "dateDisplay": "18 nov. 2026",
     "readTime": "4 min de lecture",
-    "image": "public/images/projects/noxa-audit-360.svg",
+    "image": "public/images/articles/article-audit-metrics.svg",
     "metaDescription": "Comment réussir un audit marketing 360° orienté résultats en distinguant vanity metrics et indicateurs business (CAC, LTV, ROI, taux de rebond).",
     "excerpt": "Le nombre d'abonnés ou d'impressions rassure l'ego, rarement la trésorerie. Voici comment structurer un diagnostic marketing 360° utile à un Comité de Direction.",
     "sections": [
@@ -39,7 +39,7 @@
     "date": "2026-11-10",
     "dateDisplay": "10 nov. 2026",
     "readTime": "5 min de lecture",
-    "image": "public/images/projects/noxa-plan-action-gantt.svg",
+    "image": "public/images/articles/article-gantt-murphy.svg",
     "metaDescription": "Méthode QQOQCCP, gestion des dépendances Gantt, marge de sécurité +20 % et provision budgétaire +10 % : guide pratique pour piloter un lancement marketing sans dérapage.",
     "excerpt": "Un imprimeur en retard ou un site livré 48h après le début des publicités peut compromettre un lancement. Comment blinder son planning et son enveloppe budgétaire.",
     "sections": [
@@ -70,7 +70,7 @@
     "date": "2026-11-02",
     "dateDisplay": "2 nov. 2026",
     "readTime": "4 min de lecture",
-    "image": "public/images/projects/noxa-cahier-charges-web.svg",
+    "image": "public/images/articles/article-seo-b2b.svg",
     "metaDescription": "Architecture éditoriale, balisage Hn, preuves sociales et formulaire court : les leviers SEO et copywriting pour transformer le trafic B2B en demandes qualifiées.",
     "excerpt": "Attirer du trafic ne suffit pas si 80 % des visiteurs repartent en quelques secondes. Les fondamentaux éditoriaux et techniques d'une page d'offre B2B performante.",
     "sections": [

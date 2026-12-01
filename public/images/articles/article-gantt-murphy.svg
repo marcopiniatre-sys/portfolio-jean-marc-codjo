@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091B3A"/>
+      <stop offset="100%" stop-color="#153B78"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg2)"/>
+  <circle cx="660" cy="400" r="210" fill="#3B82F6" opacity="0.16"/>
+  <rect x="44" y="44" width="712" height="432" rx="18" fill="none" stroke="rgba(191,219,254,0.18)" stroke-width="1.5"/>
+  <rect x="76" y="84" width="234" height="32" rx="16" fill="rgba(59,130,246,0.22)" stroke="#60A5FA" stroke-width="1"/>
+  <text x="193" y="105" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="12" letter-spacing="1.4" fill="#DBEAFE">INSIGHT · PLANIFICATION</text>
+  <text x="76" y="182" font-family="system-ui,sans-serif" font-weight="800" font-size="36" fill="#FFFFFF">Gantt, Budget &amp;</text>
+  <text x="76" y="230" font-family="system-ui,sans-serif" font-weight="800" font-size="36" fill="#93C5FD">Loi de Murphy</text>
+  <text x="76" y="274" font-family="system-ui,sans-serif" font-size="17" fill="#CBD5E1">Sécuriser ses délais (+20 %) et son enveloppe (+10 %) avant le Jour J</text>
+  <!-- Stylized minimal timeline graphic -->
+  <g transform="translate(76,320)">
+    <rect y="0" width="648" height="18" rx="9" fill="rgba(255,255,255,0.08)"/>
+    <rect y="0" width="210" height="18" rx="9" fill="#FFFFFF"/>
+    <rect x="216" y="0" width="54" height="18" rx="9" fill="#60A5FA"/>
+
+    <rect y="36" width="648" height="18" rx="9" fill="rgba(255,255,255,0.08)"/>
+    <rect x="140" y="36" width="250" height="18" rx="9" fill="#FFFFFF"/>
+    <rect x="396" y="36" width="64" height="18" rx="9" fill="#60A5FA"/>
+
+    <rect y="72" width="648" height="18" rx="9" fill="rgba(255,255,255,0.08)"/>
+    <rect x="340" y="72" width="230" height="18" rx="9" fill="#FFFFFF"/>
+    <rect x="576" y="72" width="72" height="18" rx="9" fill="#60A5FA"/>
+
+    <text x="0" y="122" font-family="system-ui,sans-serif" font-weight="700" font-size="13" fill="#DBEAFE">QQOQCCP  ·  Dépendances Critiques  ·  4 Masses Budgétaires  ·  Réserve +10 %</text>
+  </g>
+</svg>

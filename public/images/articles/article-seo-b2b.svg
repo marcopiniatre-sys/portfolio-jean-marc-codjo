@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050E1E"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#bg3)"/>
+  <circle cx="150" cy="430" r="180" fill="#2563EB" opacity="0.22"/>
+  <rect x="44" y="44" width="712" height="432" rx="18" fill="none" stroke="rgba(191,219,254,0.18)" stroke-width="1.5"/>
+  <rect x="76" y="84" width="224" height="32" rx="16" fill="rgba(59,130,246,0.22)" stroke="#60A5FA" stroke-width="1"/>
+  <text x="188" y="105" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="12" letter-spacing="1.4" fill="#DBEAFE">INSIGHT · SEO &amp; B2B</text>
+  <text x="76" y="182" font-family="system-ui,sans-serif" font-weight="800" font-size="36" fill="#FFFFFF">Landing Page B2B :</text>
+  <text x="76" y="230" font-family="system-ui,sans-serif" font-weight="800" font-size="36" fill="#60A5FA">SEO &amp; Conversion</text>
+  <text x="76" y="274" font-family="system-ui,sans-serif" font-size="17" fill="#CBD5E1">Faire chuter le taux de rebond et transformer le trafic en leads qualifiés</text>
+  <line x1="76" y1="318" x2="724" y2="318" stroke="rgba(191,219,254,0.2)" stroke-width="1"/>
+  <g transform="translate(76,348)">
+    <rect width="204" height="86" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(191,219,254,0.2)"/>
+    <text x="20" y="36" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">&lt; 2,5 s</text>
+    <text x="20" y="62" font-family="system-ui,sans-serif" font-size="12.5" fill="#BFDBFE">Vitesse mobile 4G (LCP)</text>
+
+    <rect x="222" width="204" height="86" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(191,219,254,0.2)"/>
+    <text x="242" y="36" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">H1 – H3</text>
+    <text x="242" y="62" font-family="system-ui,sans-serif" font-size="12.5" fill="#BFDBFE">Sémantique &amp; intention</text>
+
+    <rect x="444" width="204" height="86" rx="14" fill="rgba(37,99,235,0.3)" stroke="#60A5FA"/>
+    <text x="464" y="36" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">4 champs</text>
+    <text x="464" y="62" font-family="system-ui,sans-serif" font-size="12.5" fill="#DBEAFE">Formulaire zéro friction</text>
+  </g>
+</svg>

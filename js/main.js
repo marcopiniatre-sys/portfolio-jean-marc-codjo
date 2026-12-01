@@ -768,7 +768,7 @@
       <span class="tag-pill" style="margin-bottom:12px;display:inline-block;">Service</span>
       <h2 id="modal-title" style="font-size:1.55rem;font-weight:800;margin-bottom:10px;">${service.title}</h2>
       <p style="color:var(--text-secondary);margin-bottom:16px;">${service.short}</p>
-      <h3 class="modal-section-h">Livrables &amp; interventions inclus</h3>
+      <h3 class="modal-section-h">Interventions &amp; réalisations incluses</h3>
       <ul class="modal-list">
         ${service.deliverables.map((d) => `<li>${d}</li>`).join('')}
       </ul>
@@ -883,9 +883,24 @@
           feedback.textContent = `Merci ${name} ! Votre message a bien été envoyé. Je vous répondrai rapidement.`;
           form.reset();
         } else {
-          // Mode local / avant configuration Formspree : confirmation + ouverture mailto optionnelle
+          // Envoi direct sans serveur : pré-remplissage e-mail + lien WhatsApp prêt à envoyer
+          const emailAddr = siteData?.identity?.emailParts
+            ? `${siteData.identity.emailParts.user}@${siteData.identity.emailParts.domain}`
+            : 'marcopiniatre@gmail.com';
+          const mailBody = `Bonjour Jean-Marc,\n\n${message}\n\n—\n${name}\n${email}`;
+          const mailtoUrl = `mailto:${emailAddr}?subject=${encodeURIComponent(`[Portfolio] ${subject}`)}&body=${encodeURIComponent(mailBody)}`;
+          const waText = `Bonjour Jean-Marc, je vous contacte depuis votre portfolio au sujet de : ${subject}.\n\n${message}\n\n— ${name} (${email})`;
+          const waUrl = `https://wa.me/2290166578880?text=${encodeURIComponent(waText)}`;
+
           feedback.classList.add('is-success');
-          feedback.textContent = `Merci ${name} ! Votre demande est validée (mode aperçu local : renseignez votre endpoint Formspree dans data/site.json pour activer l'envoi automatique, ou écrivez directement sur WhatsApp).`;
+          feedback.innerHTML = `
+            <strong>Merci ${name} !</strong> Votre message est prêt à être transmis. Choisissez votre canal préféré pour l'envoyer immédiatement :
+            <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;">
+              <a href="${mailtoUrl}" class="btn-pill btn-pill-green" style="padding:7px 14px;font-size:0.84rem;">Envoyer par e-mail ↗</a>
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill-outline" style="padding:7px 14px;font-size:0.84rem;">Envoyer sur WhatsApp ↗</a>
+            </div>
+          `;
+          window.location.href = mailtoUrl;
           form.reset();
         }
       } catch (err) {
