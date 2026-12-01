@@ -453,6 +453,7 @@
             <span class="project-num-badge" aria-hidden="true">${p.number}</span>
             <div class="project-accordion-heading">
               <h3 class="project-accordion-title">${p.shortTitle}</h3>
+              ${p.storyHook ? `<p class="project-story-hook">${p.storyHook}</p>` : ''}
               <div class="project-accordion-meta">
                 ${p.phaseLabel ? `<span class="phase-pill">${p.phaseLabel}</span>` : ''}
                 <span class="tag-pill">${p.category}</span>

@@ -52,8 +52,8 @@
     <text x="258" y="92" font-family="system-ui,sans-serif" font-size="11" fill="#6B7280">Forfait annuel fixe sans jargon</text>
     <text x="258" y="108" font-family="system-ui,sans-serif" font-size="11" fill="#0F2C59">&amp; continuité d'activité (+40% risques)</text>
     <rect x="464" y="48" width="192" height="78" rx="12" fill="#0F2C59"/>
-    <text x="480" y="76" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#2563EB">90 M FCFA</text>
+    <text x="480" y="76" font-family="system-ui,sans-serif" font-weight="800" font-size="22" fill="#93C5FD">90 M FCFA</text>
     <text x="480" y="96" font-family="system-ui,sans-serif" font-weight="600" font-size="11.5" fill="#FFFFFF">15 nouveaux clients PME</text>
-    <text x="480" y="114" font-family="system-ui,sans-serif" font-size="11" fill="#BFDBFE">Budget cadré : 6,1 M FCFA</text>
+    <text x="480" y="114" font-family="system-ui,sans-serif" font-size="11" fill="#DBEAFE">Budget cadré : 6,1 M FCFA</text>
   </g>
 </svg>

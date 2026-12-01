@@ -8,7 +8,7 @@
   <text x="236" y="70" font-family="system-ui,sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">Plan d'Action QQOQCCP &amp; Budget 6,1 M FCFA</text>
   <!-- Gantt chart mockup -->
   <g transform="translate(60,118)">
-    <text x="0" y="16" font-family="system-ui,sans-serif" font-weight="800" font-size="13" fill="#0F2C59">RÉTRO-PLANNING GANTT (14 SEMAINES · MARGE LOI DE MURPHY +20 % EN ORANGE)</text>
+    <text x="0" y="16" font-family="system-ui,sans-serif" font-weight="800" font-size="13" fill="#0F2C59">RÉTRO-PLANNING GANTT (14 SEMAINES · MARGE LOI DE MURPHY +20 % EN BLEU ROI)</text>
     <!-- Header grid -->
     <rect y="28" width="680" height="26" rx="8" fill="#F4F4F2"/>
     <text x="14" y="45" font-family="system-ui,sans-serif" font-weight="700" font-size="11" fill="#4B5563">Tâches opérationnelles (3 Axes)</text>
@@ -60,8 +60,8 @@
     <text x="428" y="80" font-family="system-ui,sans-serif" font-size="10.5" fill="#4B5563">Sales Nav, Zoom, Canva</text>
 
     <rect x="552" width="128" height="104" rx="14" fill="#0F2C59"/>
-    <text x="566" y="28" font-family="system-ui,sans-serif" font-weight="700" font-size="11" fill="#2563EB">Murphy (+10%)</text>
+    <text x="566" y="28" font-family="system-ui,sans-serif" font-weight="700" font-size="11" fill="#93C5FD">Murphy (+10 %)</text>
     <text x="566" y="58" font-family="system-ui,sans-serif" font-weight="800" font-size="18" fill="#FFFFFF">555 k</text>
-    <text x="566" y="82" font-family="system-ui,sans-serif" font-weight="700" font-size="11" fill="#BFDBFE">Total : 6,1 M FCFA</text>
+    <text x="566" y="82" font-family="system-ui,sans-serif" font-weight="700" font-size="11" fill="#DBEAFE">Total : 6,1 M FCFA</text>
   </g>
 </svg>
