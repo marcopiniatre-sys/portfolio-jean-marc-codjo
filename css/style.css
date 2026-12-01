@@ -1076,6 +1076,49 @@ button, input, textarea, select {
   font-style: italic;
 }
 
+.about-pillars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.about-pillar-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(191, 219, 254, 0.18);
+}
+
+.about-pillar-num {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #93C5FD;
+  background: rgba(59, 130, 246, 0.24);
+  padding: 3px 7px;
+  border-radius: 6px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.about-pillar-item strong {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  margin-bottom: 2px;
+}
+
+.about-pillar-item span {
+  display: block;
+  font-size: 0.78rem;
+  color: rgba(226, 232, 240, 0.82);
+  line-height: 1.38;
+}
+
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

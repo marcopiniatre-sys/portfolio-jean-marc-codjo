@@ -240,7 +240,18 @@
     if (paraEl) {
       const leadHtml = about.lead ? `<p class="about-lead">${about.lead}</p>` : '';
       const bodyHtml = about.paragraphs.map((p) => `<p>${p}</p>`).join('');
-      paraEl.innerHTML = `${leadHtml}<div class="about-story">${bodyHtml}</div>`;
+      const pillarsHtml = about.pillars
+        ? `<div class="about-pillars">${about.pillars.map((pl) => `
+            <div class="about-pillar-item">
+              <span class="about-pillar-num">${pl.num}</span>
+              <div>
+                <strong>${pl.title}</strong>
+                <span>${pl.desc}</span>
+              </div>
+            </div>
+          `).join('')}</div>`
+        : '';
+      paraEl.innerHTML = `${leadHtml}<div class="about-story">${bodyHtml}</div>${pillarsHtml}`;
     }
     if (statsEl) {
       statsEl.innerHTML = about.stats.map((st) => `
