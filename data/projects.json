@@ -2,22 +2,32 @@
   {
     "slug": "noxa-it-audit-strategique-360",
     "number": "01",
+    "phaseStep": 1,
+    "phaseLabel": "Étape 1/5 · Audit & Stratégie",
+    "phaseShort": "Audit & Stratégie",
     "title": "Audit Stratégique 360° & Repositionnement B2B — NOXA IT",
     "shortTitle": "Audit 360°",
     "category": "Gestion de projet 360°",
     "tags": ["Gestion de projet 360°", "Audit 360°", "Stratégie B2B"],
-    "date": "Formation Gestion de Projets Marketing 360°",
+    "date": "Parcours Gestion de Projets Marketing 360° (OIF / D-CLIC)",
     "client": "NOXA Ingénierie & Télécoms (NOXA IT — 5 pays Afrique de l'Ouest)",
     "image": "public/images/projects/noxa-audit-360.svg",
     "imageAlt": "Aperçu du rapport d'audit stratégique 360° pour NOXA IT : méthode Démarrer Arrêter Continuer et segmentation DSI / DG",
     "excerpt": "Diagnostic complet d'une ESN de 35 collaborateurs dépendante à 85 % des marchés publics et définition de 3 axes stratégiques pour conquérir le marché PME privé.",
+    "executiveProblem": "Risque financier critique pour la Direction : 85 % du chiffre d'affaires dépend des appels d'offres publics (cycles longs de 6 à 9 mois, 28 % de succès), tandis que le canal privé stagne faute de visibilité digitale (site obsolète à 82 % de taux de rebond, 0 FCFA investi en acquisition).",
+    "narrativeBridge": "Point de départ du cycle projet : ce diagnostic pose les bases factuelles qui guident la priorisation des tâches et l'allocation budgétaire de l'Étape 2 (Plan d'action & Budget).",
+    "codirSummary": [
+      { "label": "Enjeu", "text": "Sécuriser 90 M FCFA de revenus privés récurrents en 12 mois (15 PME à 6 M FCFA/an) pour réduire la dépendance aux marchés publics." },
+      { "label": "Décision", "text": "Recentrer la proposition de valeur autour d'un forfait clé en main (« Pack Résilience & Cybersécurité PME ») ciblant deux décideurs : DSI/RSSI et DG." },
+      { "label": "Impact", "text": "Feuille de route validée en 3 axes (Offre, Vitrine mobile-first, Acquisition phygitale) cadrée dans une enveloppe stricte de 6,1 M FCFA." }
+    ],
     "context": "Créée en 2005 à Lomé (Togo) avec 5 agences régionales (Bénin, Togo, Burkina Faso, Niger, Côte d'Ivoire), NOXA IT réalisait 85 % de son chiffre d'affaires sur les appels d'offres publics (cycle de 6 à 9 mois, 28 % de taux de succès). Son site n'était plus mis à jour depuis 3 ans (82 % de taux de rebond) et aucune publicité digitale n'était active. Objectif : lancer l'offre forfaitaire « Pack Résilience & Cybersécurité PME » (6 000 000 FCFA/an) pour signer 15 clients privés en 12 mois (90 000 000 FCFA de CA récurrent) avec un budget de 6 100 000 FCFA.",
-    "role": "Chef de Projet Marketing 360° (Auteur de l'audit et des recommandations Codir — Mission tutorée D-CLIC / OIF)",
+    "role": "Chef de Projet Marketing 360° (Auteur de l'audit stratégique, de la plateforme de marque et des recommandations Codir)",
     "tools": ["Méthode Démarrer / Arrêter / Continuer", "Analyse KPIs Business", "Segmentation Comportementale", "Plateforme de Marque (UVP)"],
     "actions": [
       "Réalisation du diagnostic terrain selon la matrice « Démarrer / Arrêter / Continuer » en écartant les vanity metrics.",
-      "Identification des 4 freins business critiques (85 % dépendance marchés publics, 82 % taux de rebond, 45 % taux de renouvellement privé, 0 FCFA en acquisition) et du levier marché (+40 % d'attaques rançongiciels en Afrique de l'Ouest).",
-      "Construction de la segmentation comportementale de 2 profils décisionnels : le DSI/RSSI débordé (déclencheur : preuve technique, démo live, badges Kaspersky/Veeam Gold) et le Directeur Général prudent (déclencheur : forfait fixe clair et continuité d'activité).",
+      "Identification des 4 freins business critiques (85 % de dépendance aux marchés publics, 82 % de taux de rebond, 45 % de renouvellement privé, 0 FCFA en acquisition) et du levier marché (+40 % d'attaques rançongiciels en Afrique de l'Ouest).",
+      "Construction de la segmentation comportementale de 2 profils décisionnels : le DSI/RSSI débordé (preuve technique, démo live, badges Kaspersky/Veeam Gold) et le Directeur Général prudent (forfait fixe clair et continuité d'activité).",
       "Formalisation de 3 axes stratégiques correctifs : structuration du Pack Résilience PME, refonte mobile-first du site web et acquisition B2B phygitale sur 5 pays."
     ],
     "results": [
@@ -26,29 +36,72 @@
       { "value": "2 profils", "label": "Segments comportementaux DSI & DG cartographiés" },
       { "value": "90 M FCFA", "label": "Objectif CA annuel cadré (15 PME à 6 M/an)" }
     ],
+    "dataBoard": {
+      "type": "matrix",
+      "title": "Matrice Décisionnelle d'Audit 360° — Démarrer / Arrêter / Continuer",
+      "columns": [
+        {
+          "badge": "Démarrer",
+          "tone": "blue",
+          "items": [
+            "Lancer le Pack Résilience PME (forfait lisible à 6 M FCFA/an)",
+            "Refondre le site en mobile-first orienté prise de RDV audit 2h",
+            "Activer l'acquisition B2B phygitale (LinkedIn Ads + Cyber Breakfast)"
+          ]
+        },
+        {
+          "badge": "Arrêter",
+          "tone": "slate",
+          "items": [
+            "La dépendance exclusive aux appels d'offres publics (cycles 6-9 mois)",
+            "Le jargon technique opaque face aux Directeurs Généraux",
+            "Un site vitrine non mis à jour générant 82 % de rebond"
+          ]
+        },
+        {
+          "badge": "Continuer",
+          "tone": "navy",
+          "items": [
+            "Capitaliser sur 20 ans d'ancrage et 5 agences en Afrique de l'Ouest",
+            "Mettre en avant les certifications Gold Kaspersky & Veeam",
+            "Valoriser la proximité terrain et le support réactif local"
+          ]
+        }
+      ]
+    },
     "deliverableUrl": "public/deliverables/Livrable-1-Rapport-Audit-NOXA-IT.pdf",
     "deliverableLabel": "Télécharger le Rapport d'Audit (PDF)"
   },
   {
     "slug": "noxa-it-plan-action-gantt-budget",
     "number": "02",
+    "phaseStep": 2,
+    "phaseLabel": "Étape 2/5 · Planification & Budget",
+    "phaseShort": "Planification & Budget",
     "title": "Plan d'Action QQOQCCP, Rétro-planning Gantt & Budget — NOXA IT",
     "shortTitle": "Plan d'action & Budget",
     "category": "Gestion de projet 360°",
     "tags": ["Gestion de projet 360°", "Gantt & Budget", "QQOQCCP"],
-    "date": "Formation Gestion de Projets Marketing 360°",
+    "date": "Parcours Gestion de Projets Marketing 360° (OIF / D-CLIC)",
     "client": "NOXA Ingénierie & Télécoms (NOXA IT)",
     "image": "public/images/projects/noxa-plan-action-gantt.svg",
     "imageAlt": "Aperçu du plan d'action QQOQCCP, du diagramme de Gantt sur 14 semaines et du budget marketing de 6 100 000 FCFA",
     "excerpt": "Déclinaison opérationnelle en 9 tâches chiffrées sur 14 semaines avec dépendances, marges de sécurité (+20 %) et budget calibré aux prix réels du marché Cotonou/Lomé.",
+    "executiveProblem": "Problématique budgétaire & opérationnelle : comment exécuter 3 chantiers critiques (offre, refonte web, lancement 5 pays) sans brûler le budget média avant la mise en ligne du site, tout en respectant une enveloppe stricte de 6 100 000 FCFA devant la Direction Financière ?",
+    "narrativeBridge": "Suite aux 3 axes issus de l'Audit (Étape 1), cette planification verrouille les délais, responsabilités et coûts afin de cadrer précisément le prestataire web à l'Étape 3 (Cahier des charges).",
+    "codirSummary": [
+      { "label": "Enjeu", "text": "Traduire la stratégie en plan exécutable sur 14 semaines sans dépassement budgétaire ni goulot d'étranglement technique." },
+      { "label": "Décision", "text": "Séquencer 9 tâches (1 responsable unique/tâche), ajouter +20 % de marge délai et provisionner 10 % de réserve Loi de Murphy (555 k FCFA)." },
+      { "label": "Impact", "text": "Budget défendable calibré aux tarifs réels Cotonou/Lomé (6 100 000 FCFA au franc près) et dépendances critiques sécurisées." }
+    ],
     "context": "À la suite de l'audit stratégique, il fallait traduire les 3 axes prioritaires en un plan d'exécution sans zone d'ombre : affecter un seul responsable par tâche, sécuriser les dépendances critiques (site web prêt avant les publicités LinkedIn) et bâtir un budget défendable devant la Direction Financière dans une enveloppe stricte de 6 100 000 FCFA.",
-    "role": "Chef de Projet Marketing 360° (Conception du plan d'action, du rétro-planning Gantt et du modèle budgétaire Excel)",
+    "role": "Chef de Projet Marketing 360° (Conception du plan d'action QQOQCCP, du rétro-planning Gantt et du modèle budgétaire Excel)",
     "tools": ["Excel / Google Sheets", "Méthode QQOQCCP", "Diagramme de Gantt", "Loi de Murphy (+20 % délais / +10 % budget)"],
     "actions": [
-      "Découpage des 3 axes en 9 tâches opérationnelles séquencées (Axe 1 Produit → Axe 2 Vitrine → Axe 3 Acquisition) avec un responsable unique par livrable.",
-      "Construction d'un rétro-planning Gantt sur 14 semaines (janvier à avril 2027) intégrant les blocages/dépendances et une marge de sécurité de +20 % sur chaque tâche.",
+      "Découpage des 3 axes en 9 tâches opérationnelles séquencées (Axe 1 Produit → Axe 2 Vitrine → Axe 3 Acquisition) avec un responsable unique par chantier.",
+      "Construction d'un rétro-planning Gantt sur 14 semaines (janvier à avril 2027) intégrant les dépendances bloquantes et une marge de sécurité de +20 % sur chaque jalon.",
       "Benchmarking des tarifs réels du marché Cotonou/Lomé (développeur WordPress senior, impression 250g, hôtels 4 étoiles Golden Tulip / Onomo, CPC/CPL LinkedIn B2B Afrique de l'Ouest).",
-      "Structuration du budget dynamique par 4 masses de coûts (Achats Médias 1,5 M · Production 545 k · Prestataires 2,85 M · Outils 650 k) + Provision Murphy obligatoire de +10 % (555 000 FCFA)."
+      "Structuration du budget dynamique par 4 masses de coûts (Prestataires 2,85 M · Achats Médias 1,50 M · Outils 650 k · Production 545 k) + Provision Murphy obligatoire de +10 % (555 000 FCFA)."
     ],
     "results": [
       { "value": "6,1 M FCFA", "label": "Budget total équilibré au franc près" },
@@ -56,23 +109,49 @@
       { "value": "+20 %", "label": "Marge sécurité intégrée sur chaque jalon" },
       { "value": "555 k FCFA", "label": "Réserve Murphy (+10 %) provisionnée" }
     ],
+    "dataBoard": {
+      "type": "budget-gantt",
+      "title": "Synthèse Visuelle — Allocation Budgétaire (6,1 M FCFA) & Macro-Gantt (14 Semaines)",
+      "budget": [
+        { "label": "Prestataires (Web, Événementiel, RP)", "amount": "2 850 000 FCFA", "pct": 46.7 },
+        { "label": "Achats Médias (LinkedIn Ads 5 pays)", "amount": "1 500 000 FCFA", "pct": 24.6 },
+        { "label": "Outils & Licences (CRM, Tracking, IA)", "amount": "650 000 FCFA", "pct": 10.7 },
+        { "label": "Provision Risques Loi de Murphy (+10 %)", "amount": "555 000 FCFA", "pct": 9.1 },
+        { "label": "Production Supports & Print 250g", "amount": "545 000 FCFA", "pct": 8.9 }
+      ],
+      "gantt": [
+        { "label": "Axe 1 · Offre Pack PME & Argumentaire", "period": "S1 → S4", "start": 0, "span": 28 },
+        { "label": "Axe 2 · Refonte Web Mobile-First & Recette", "period": "S3 → S9", "start": 15, "span": 48 },
+        { "label": "Axe 3 · Campagnes LinkedIn & Cyber Breakfast", "period": "S9 → S14", "start": 58, "span": 42 }
+      ]
+    },
     "deliverableUrl": "public/deliverables/Livrable-2-Plan-Action-Marketing-NOXA-IT.xlsx",
     "deliverableLabel": "Télécharger le Plan d'Action & Budget (XLSX)"
   },
   {
     "slug": "noxa-it-cahier-des-charges-refonte-web",
     "number": "03",
+    "phaseStep": 3,
+    "phaseLabel": "Étape 3/5 · Coordination & CDC",
+    "phaseShort": "Coordination & CDC",
     "title": "Cahier des Charges — Refonte Web Mobile-First & Landing Page PME",
     "shortTitle": "Cahier des charges Web",
     "category": "SEO & Contenu",
     "tags": ["SEO & Contenu", "Copywriting", "Cahier des charges"],
-    "date": "Formation Gestion de Projets Marketing 360°",
+    "date": "Parcours Gestion de Projets Marketing 360° (OIF / D-CLIC)",
     "client": "NOXA Ingénierie & Télécoms (NOXA IT)",
     "image": "public/images/projects/noxa-cahier-charges-web.svg",
     "imageAlt": "Aperçu du cahier des charges de refonte mobile-first de NOXA IT : architecture 5 pages, landing page Pack PME et exigences SEO PageSpeed",
     "excerpt": "Rédaction du cahier des charges complet pour piloter un prestataire WordPress : architecture SEO, landing page orientée conversion et exigences techniques 4G mobile.",
+    "executiveProblem": "Risque de perte sèche sur l'acquisition : envoyer du trafic LinkedIn payant vers un site affichant 82 % de taux de rebond et illisible sur smartphone aurait détruit la rentabilité des campagnes avant même le premier rendez-vous commercial.",
+    "narrativeBridge": "Dépendance critique identifiée au Gantt (Étape 2) : ce cahier des charges sécurise la refonte web (1,3 M FCFA) afin que la landing page convertisse efficacement le trafic du Lancement Phygital (Étape 4).",
+    "codirSummary": [
+      { "label": "Enjeu", "text": "Ramener le taux de rebond de 82 % à moins de 45 % et capter 25+ demandes d'audit PME avant même l'accélération publicitaire." },
+      { "label": "Décision", "text": "Cadrer un prestataire WordPress sur 5 pages clés, un formulaire court à 4 champs, un score PageSpeed > 85/100 et un paiement en 3 jalons." },
+      { "label": "Impact", "text": "Zéro dérive financière ou technique (clause de propriété intégrale, recettage 4G mobile et charte éditoriale B2B validée)." }
+    ],
     "context": "Avec 82 % de taux de rebond sur un site obsolète non lisible sur smartphone, NOXA IT risquait de brûler son budget LinkedIn Ads sans convertir. Il fallait cadrer précisément le prestataire web externe (budget 1 300 000 FCFA TTC) sur l'architecture, le copywriting rassurant pour les DG/DSI, la performance mobile et les jalons de recettage.",
-    "role": "Responsable Projet & Validation Éditoriale (Rédaction du cahier des charges, architecture de conversion et suivi technique avec Lionel)",
+    "role": "Responsable Projet & Validation Éditoriale (Rédaction du cahier des charges, architecture de conversion et coordination technique prestataire)",
     "tools": ["Cahier des Charges (CDC)", "UX & Copywriting B2B", "SEO Technique (WebP, LCP, H1-H3)", "WordPress / Gutenberg"],
     "actions": [
       "Définition d'une architecture claire en 5 pages centrée sur la Landing Page dédiée « Pack Résilience & Cybersécurité PME » (6 000 000 FCFA/an).",
@@ -86,21 +165,41 @@
       { "value": "25+ leads", "label": "Objectif demandes d'audit avant Ads" },
       { "value": "1,3 M FCFA", "label": "Budget prestataire cadré en 4 étapes" }
     ],
+    "dataBoard": {
+      "type": "specs",
+      "title": "Architecture de Conversion & Exigences Contractuelles Prestataire (1,3 M FCFA)",
+      "specs": [
+        { "k": "Architecture 5 pages", "v": "Accueil · Landing Page Pack PME · Preuves & Références · À propos · Demande d'Audit 2h" },
+        { "k": "Performance 4G Mobile", "v": "Google PageSpeed > 85/100 · LCP < 2,5 s · Images WebP · Balisage sémantique H1–H3" },
+        { "k": "Tunnel de Conversion", "v": "Formulaire 4 champs max · Bouton WhatsApp Business · Alerte commerciale temps réel" },
+        { "k": "Gouvernance & Paiement", "v": "40 % démarrage · 40 % recette pré-prod · 20 % mise en ligne + propriété intégrale code" }
+      ]
+    },
     "deliverableUrl": "public/deliverables/Livrable-3-Cahier-des-Charges-NOXA-IT.pdf",
     "deliverableLabel": "Télécharger le Cahier des Charges (PDF)"
   },
   {
     "slug": "noxa-it-plan-lancement-phygital-360",
     "number": "04",
+    "phaseStep": 4,
+    "phaseLabel": "Étape 4/5 · Lancement Phygital",
+    "phaseShort": "Lancement Phygital",
     "title": "Plan de Lancement Phygital 360° & Passerelles 3T — 5 Pays",
     "shortTitle": "Plan de lancement 360°",
     "category": "Communication",
     "tags": ["Communication", "Gestion de projet 360°", "Acquisition"],
-    "date": "Formation Gestion de Projets Marketing 360°",
+    "date": "Parcours Gestion de Projets Marketing 360° (OIF / D-CLIC)",
     "client": "NOXA Ingénierie & Télécoms (NOXA IT — Togo, Bénin, Burkina, Niger, Côte d'Ivoire)",
     "image": "public/images/projects/noxa-plan-lancement-3t.svg",
     "imageAlt": "Aperçu du plan de lancement 360° NOXA IT : canaux phygital, passerelles QR codes méthode 3T et planning J-30 à J+21",
     "excerpt": "Orchestration d'un lancement multicanal associant LinkedIn Ads, matinales « Cyber Breakfast » à Lomé et Cotonou, webinaire 5 pays et passerelles QR codes 3T.",
+    "executiveProblem": "Défi commercial B2B en Afrique de l'Ouest : aucun dirigeant ne signe un contrat cybersécurité de 6 M FCFA uniquement après un clic publicitaire. Il fallait relier génération de leads digitale sur 5 pays et confiance physique en présentiel, sans perte de traçabilité.",
+    "narrativeBridge": "Une fois la nouvelle vitrine web recettée (Étape 3), ce dispositif active la demande sur 5 pays et alimente en données réelles le Tableau de bord de pilotage (Étape 5).",
+    "codirSummary": [
+      { "label": "Enjeu", "text": "Générer des rendez-vous qualifiés avec 60 décideurs (DG & DSI) à Lomé et Cotonou tout en couvrant 5 pays simultanément." },
+      { "label": "Décision", "text": "Coupler LinkedIn Ads, 2 matinales « Cyber Breakfast » (démo live Kaspersky/Veeam), webinaire régional et passerelles QR codes UTM (Méthode 3T)." },
+      { "label": "Impact", "text": "100 % des supports papier traçables en digital, rétro-planning cadencé J-30 → J+21 et Plan B Loi de Murphy prêt (réseau, électricité, sur-invitation)." }
+    ],
     "context": "En B2B Afrique de l'Ouest, un dirigeant signe rarement un contrat annuel de 6 000 000 FCFA uniquement après une publicité en ligne. Il fallait créer une synergie fluide entre prospection digitale sur 5 pays et rencontres d'affaires en présentiel, tout en anticipant les risques terrain (coupures réseau/électricité, désistements).",
     "role": "Chef de Projet Marketing 360° (Stratégie phygitale, dispositif RP/partenaires, calendrier J-30 → J+21 et plan de secours)",
     "tools": ["Stratégie Phygitale 360°", "Méthode des 3T (QR Codes + UTM)", "LinkedIn Ads & Sales Navigator", "Événementiel & Relations Presse"],
@@ -116,21 +215,64 @@
       { "value": "3 phases", "label": "Séquençage complet de J-30 à J+21" },
       { "value": "100 %", "label": "Supports papier tracés par QR codes UTM (3T)" }
     ],
+    "dataBoard": {
+      "type": "matrix",
+      "title": "Orchestration Phygitale (J-30 → J+21) & Passerelles Méthode 3T",
+      "columns": [
+        {
+          "badge": "Phase 1 · Teasing (J-30 → J-1)",
+          "tone": "blue",
+          "items": [
+            "LinkedIn Ads & Sales Navigator sur 5 pays (ciblage DG/DSI)",
+            "Sur-invitation calibrée (45 inscrits visés pour 30 présents/ville)",
+            "Communiqué presse économique & kit partenaires"
+          ]
+        },
+        {
+          "badge": "Phase 2 · Jour J (Cyber Breakfast)",
+          "tone": "navy",
+          "items": [
+            "Démo live d'attaque rançongiciel bloquée (Kaspersky + Veeam)",
+            "QR codes 3T (Traçables UTM, Transitifs WhatsApp/Audit, Temporels)",
+            "Plan B Murphy prêt : 2 box 4G, onduleur et vidéo secours USB"
+          ]
+        },
+        {
+          "badge": "Phase 3 · Amplification (J+1 → J+21)",
+          "tone": "slate",
+          "items": [
+            "Relance chaude sous 24h pour planifier les diagnostics 2h gratuits",
+            "Webinaire régional 5 pays + diffusion replay & étude de cas",
+            "Suivi conversion leads → audits → contrats signés"
+          ]
+        }
+      ]
+    },
     "deliverableUrl": "public/deliverables/Livrable-4-Plan-de-Lancement-360-NOXA-IT.pptx",
     "deliverableLabel": "Télécharger le Plan de Lancement (PPTX)"
   },
   {
     "slug": "noxa-it-tableau-de-bord-pilotage-roi",
     "number": "05",
+    "phaseStep": 5,
+    "phaseLabel": "Étape 5/5 · Pilotage KPIs & ROI",
+    "phaseShort": "Pilotage & ROI",
     "title": "Tableau de Bord de Pilotage ROI / KPIs & Note Codir — NOXA IT",
     "shortTitle": "Tableau de bord ROI",
     "category": "Gestion de projet 360°",
     "tags": ["Gestion de projet 360°", "KPIs & ROI", "Dataviz Excel"],
-    "date": "Formation Gestion de Projets Marketing 360°",
+    "date": "Parcours Gestion de Projets Marketing 360° (OIF / D-CLIC)",
     "client": "NOXA Ingénierie & Télécoms (NOXA IT)",
     "image": "public/images/projects/noxa-dashboard-roi.svg",
     "imageAlt": "Aperçu du tableau de bord de pilotage NOXA IT : 84 M FCFA générés, 14 contrats signés, 140 leads audit et ROI de 1 277 %",
     "excerpt": "Cockpit Excel automatisé séparant données brutes et affichage manager (5 KPIs business, suivi budgétaire 12 mois) + synthèse décisionnelle « Quoi / Donc / Et maintenant ».",
+    "executiveProblem": "Exigence de pilotage Direction Générale : prouver la rentabilité réelle des 6,1 M FCFA investis, détecter en 5 secondes tout dérapage mensuel (coûts, rebond, creux saisonnier) et arbitrer les actions correctives sans se noyer dans des tableaux bruts.",
+    "narrativeBridge": "Bouclage complet du cycle 360° : mesure concrète de l'impact du Lancement (Étape 4) et de la Refonte Web (Étape 3) face aux objectifs initiaux de l'Audit (Étape 1).",
+    "codirSummary": [
+      { "label": "Quoi", "text": "84 M FCFA générés (14 contrats sur 15 visés, 93 % de l'objectif), 140 leads, rebond abaissé de 82 % à 46,1 % et ROI de 1 277 %." },
+      { "label": "Donc", "text": "Le modèle phygital est hautement rentable (~13,8 F rapportés/franc investi), malgré un creux d'activité en août (0 signature)." },
+      { "label": "Et maintenant", "text": "Relancer les 6 PME déjà auditées pour signer le 15e contrat, ajouter des témoignages vidéo (rebond < 40 %) et lisser l'été par e-mail/WhatsApp." }
+    ],
     "context": "Pour piloter le déploiement annuel du « Pack Résilience & Cybersécurité PME » devant le Comité de Direction, NOXA IT avait besoin d'un tableau de bord lisible en 5 secondes comparant mensuellement objectifs et réalisations, détectant automatiquement les écarts (code couleur vert/rouge) et proposant des décisions correctives immédiates.",
     "role": "Chef de Projet Marketing 360° (Architecture Excel données brutes / cockpit KPIs, analyse ROI/CAC et synthèse managériale Codir)",
     "tools": ["Excel / Google Sheets", "Mise en forme conditionnelle", "Calcul ROI & CAC", "Framework Quoi / Donc / Et maintenant"],
@@ -146,12 +288,25 @@
       { "value": "140 leads", "label": "Demandes d'audit générées (70 diagnostics 2h)" },
       { "value": "-36 pts", "label": "Baisse du taux de rebond (de 82 % à 46,1 %)" }
     ],
+    "dataBoard": {
+      "type": "kpi-cockpit",
+      "title": "Cockpit Codir — Atteinte des Objectifs & Pilotage ROI (12 Mois)",
+      "gauges": [
+        { "label": "CA Privé Récurrent (84 M / 90 M FCFA)", "value": "93,3 %", "pct": 93.3, "note": "14 PME signées sur 15 visées" },
+        { "label": "Conversion Audit → Contrat (14 / 70 diagnostics)", "value": "20,0 %", "pct": 78, "note": "6 PME chaudes en relance finale" },
+        { "label": "Réduction Taux de Rebond (82 % → 46,1 %)", "value": "-35,9 pts", "pct": 88, "note": "Cible finale < 40 % via vidéos clients" },
+        { "label": "Rentabilité Globale (6,1 M investis → 84 M CA)", "value": "1 277 % ROI", "pct": 100, "note": "~13,8 FCFA rapportés par franc investi" }
+      ]
+    },
     "deliverableUrl": "public/deliverables/Livrable-5-Tableau-de-Bord-Pilotage-NOXA-IT.xlsx",
     "deliverableLabel": "Télécharger le Tableau de Bord (XLSX)"
   },
   {
     "slug": "youtube-axe-de-leveil-croissance-monetisation",
     "number": "06",
+    "phaseStep": 6,
+    "phaseLabel": "Projet Terrain · Croissance Organique",
+    "phaseShort": "YouTube (+5 000)",
     "title": "Stratégie, Croissance & Monétisation — Chaîne YouTube Axe de l'Éveil",
     "shortTitle": "Chaîne YouTube Monétisée — Axe de l'Éveil",
     "category": "YouTube",
@@ -161,6 +316,13 @@
     "image": "public/images/projects/youtube-axe-eveil.svg",
     "imageAlt": "Étude de cas de la chaîne YouTube monétisée Axe de l'Éveil gérée par Jean-Marc CODJO (plus de 5 000 abonnés)",
     "excerpt": "Pilotage stratégique et éditorial complet d'une chaîne YouTube aujourd'hui monétisée comptant plus de 5 000 abonnés : storytelling, SEO YouTube, rétention et analyse YouTube Studio.",
+    "executiveProblem": "Défi d'acquisition 100 % organique : bâtir de zéro une audience fidèle, franchir les seuils exigeants de monétisation YouTube (abonnés + heures de visionnage) et pérenniser la croissance sans budget publicitaire.",
+    "narrativeBridge": "Preuve entrepreneuriale complémentaire au cas NOXA IT : démonstration en conditions réelles de la maîtrise de l'éditorial, du SEO vidéo et du pilotage analytique continu.",
+    "codirSummary": [
+      { "label": "Enjeu", "text": "Créer une ligne éditoriale différenciante capable de capter, retenir et monétiser une audience organique durable." },
+      { "label": "Décision", "text": "Systématiser le travail sur le hook des 30 premières secondes, le SEO YouTube (titres/miniatures/CTR) et la lecture des courbes YouTube Studio." },
+      { "label": "Impact", "text": "Plus de 5 000 abonnés organiques fidélisés et chaîne activement monétisée au Programme Partenaire YouTube." }
+    ],
     "context": "Développer et monétiser une chaîne YouTube de façon organique exige une cohérence éditoriale forte, des accroches narratives capables de retenir l'audience et une optimisation continue du référencement sur la plateforme.",
     "role": "Stratège & Gestionnaire de chaîne YouTube (Positionnement éditorial, storytelling, SEO YouTube, analyse de performance et monétisation)",
     "tools": ["YouTube Studio", "SEO YouTube", "Storytelling & Scripts", "CapCut & Canva"],
@@ -176,6 +338,16 @@
       { "value": "SEO + Rétention", "label": "Optimisation continue via YouTube Studio" },
       { "value": "100 %", "label": "Gestion éditoriale & stratégique de bout en bout" }
     ],
+    "dataBoard": {
+      "type": "specs",
+      "title": "Système de Croissance Organique — 4 Leviers Pilotés",
+      "specs": [
+        { "k": "Positionnement", "v": "Promesse éditoriale claire & identité reconnaissable (Axe de l'Éveil)" },
+        { "k": "Rétention & Scripts", "v": "Hooks narratifs dans les 30 premières secondes + rythme optimisé" },
+        { "k": "SEO & CTR", "v": "Titres orientés recherche + miniatures à fort contraste" },
+        { "k": "Pilotage Data", "v": "Analyse hebdomadaire YouTube Studio (CTR, durée moyenne, sources de trafic)" }
+      ]
+    },
     "deliverableUrl": "https://www.youtube.com/@AxedelEveil",
     "deliverableLabel": "Visiter la chaîne YouTube (@AxedelEveil)",
     "externalLink": true

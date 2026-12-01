@@ -291,6 +291,153 @@
     });
   }
 
+  function renderDataBoardHtml(board) {
+    if (!board) return '';
+    if (board.type === 'matrix') {
+      return `
+        <div class="data-board">
+          <div class="data-board-title">${board.title}</div>
+          <div class="data-matrix-grid">
+            ${board.columns.map((col) => `
+              <div class="data-matrix-col tone-${col.tone || 'blue'}">
+                <span class="data-matrix-badge">${col.badge}</span>
+                <ul>${col.items.map((it) => `<li>${it}</li>`).join('')}</ul>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+    if (board.type === 'budget-gantt') {
+      return `
+        <div class="data-board">
+          <div class="data-board-title">${board.title}</div>
+          <div class="data-split-grid">
+            <div class="data-panel">
+              <div class="data-subhead">Répartition Budgétaire (6 100 000 FCFA)</div>
+              <div class="budget-bars">
+                ${board.budget.map((b) => `
+                  <div class="budget-row">
+                    <div class="budget-meta">
+                      <span>${b.label}</span>
+                      <strong>${b.amount} <em>(${b.pct}%)</em></strong>
+                    </div>
+                    <div class="budget-track"><span class="budget-fill" style="width:${b.pct}%;"></span></div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="data-panel">
+              <div class="data-subhead">Macro-Planning Gantt (14 Semaines)</div>
+              <div class="gantt-rows">
+                ${board.gantt.map((g) => `
+                  <div class="gantt-row">
+                    <div class="gantt-meta"><span>${g.label}</span><strong>${g.period}</strong></div>
+                    <div class="gantt-track">
+                      <span class="gantt-bar" style="left:${g.start}%;width:${g.span}%;"></span>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+    if (board.type === 'kpi-cockpit') {
+      return `
+        <div class="data-board">
+          <div class="data-board-title">${board.title}</div>
+          <div class="cockpit-grid">
+            ${board.gauges.map((g) => `
+              <div class="cockpit-item">
+                <div class="cockpit-head">
+                  <span>${g.label}</span>
+                  <strong>${g.value}</strong>
+                </div>
+                <div class="budget-track"><span class="budget-fill is-accent" style="width:${g.pct}%;"></span></div>
+                <div class="cockpit-note">${g.note}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+    if (board.type === 'specs') {
+      return `
+        <div class="data-board">
+          <div class="data-board-title">${board.title}</div>
+          <div class="specs-grid">
+            ${board.specs.map((s) => `
+              <div class="spec-row">
+                <span class="spec-k">${s.k}</span>
+                <span class="spec-v">${s.v}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+    return '';
+  }
+
+  function renderProjectRoadmap() {
+    const nav = $('#project-roadmap');
+    if (!nav) return;
+
+    nav.innerHTML = projectsData.map((p) => `
+      <button type="button" class="lifecycle-step" data-roadmap-slug="${p.slug}">
+        <span class="lifecycle-num">${p.number}</span>
+        <span class="lifecycle-text">
+          <strong>${p.phaseShort || p.shortTitle}</strong>
+          <small>${p.shortTitle}</small>
+        </span>
+      </button>
+    `).join('');
+
+    $$('.lifecycle-step', nav).forEach((stepBtn) => {
+      stepBtn.addEventListener('click', () => {
+        const targetSlug = stepBtn.dataset.roadmapSlug;
+        if (activeCategory !== 'Tous') {
+          activeCategory = 'Tous';
+          renderProjectFilters();
+          renderProjects();
+        }
+        openProjectAccordionBySlug(targetSlug, true);
+      });
+    });
+  }
+
+  function openProjectAccordionBySlug(slug, shouldScroll = false) {
+    const grid = $('#projects-grid');
+    if (!grid) return;
+    let targetItem = null;
+
+    $$('.project-accordion-item', grid).forEach((item) => {
+      const btn = $('.project-accordion-trigger', item);
+      const panel = $('.project-accordion-panel', item);
+      const match = item.dataset.projectSlug === slug;
+      if (match) {
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+        panel.style.maxHeight = `${Math.max(panel.scrollHeight + 240, 2600)}px`;
+        targetItem = item;
+      } else {
+        item.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        panel.style.maxHeight = '0px';
+      }
+    });
+
+    $$('.lifecycle-step').forEach((s) => {
+      s.classList.toggle('is-active', s.dataset.roadmapSlug === slug);
+    });
+
+    if (shouldScroll && targetItem) {
+      targetItem.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
+
   function renderProjects() {
     const grid = $('#projects-grid');
     if (!grid) return;
@@ -298,7 +445,7 @@
       ? projectsData
       : projectsData.filter((p) => p.category === activeCategory || p.tags.includes(activeCategory));
 
-    // Affichage ultra-épuré en menu dépliant : on voit uniquement le titre court (ex. "Audit 360°"), les détails apparaissent dynamiquement au clic
+    // Affichage ultra-épuré en menu dépliant : on voit uniquement le titre court & l'étape, les détails apparaissent dynamiquement au clic
     grid.innerHTML = list.map((p, idx) => `
       <article class="project-accordion-item reveal is-visible" data-project-slug="${p.slug}">
         <button type="button" class="project-accordion-trigger" aria-expanded="false" aria-controls="proj-panel-${idx}">
@@ -307,6 +454,7 @@
             <div class="project-accordion-heading">
               <h3 class="project-accordion-title">${p.shortTitle}</h3>
               <div class="project-accordion-meta">
+                ${p.phaseLabel ? `<span class="phase-pill">${p.phaseLabel}</span>` : ''}
                 <span class="tag-pill">${p.category}</span>
               </div>
             </div>
@@ -316,6 +464,28 @@
 
         <div class="project-accordion-panel" id="proj-panel-${idx}">
           <div class="project-accordion-body">
+            ${p.executiveProblem ? `
+              <div class="exec-problem-box">
+                <div class="exec-problem-label">Problématique Direction / Enjeu financier résolu</div>
+                <p>${p.executiveProblem}</p>
+                ${p.narrativeBridge ? `<div class="exec-bridge"><strong>Fil conducteur :</strong> ${p.narrativeBridge}</div>` : ''}
+              </div>
+            ` : ''}
+
+            ${p.codirSummary ? `
+              <div class="codir-strip" aria-label="Synthèse Codir en 30 secondes">
+                <div class="codir-strip-title">Synthèse Codir (30 secondes)</div>
+                <div class="codir-grid">
+                  ${p.codirSummary.map((c) => `
+                    <div class="codir-cell">
+                      <span class="codir-badge">${c.label}</span>
+                      <p>${c.text}</p>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+
             <div class="project-detail-layout">
               <div>
                 <div class="project-detail-visual">
@@ -330,7 +500,7 @@
                 <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:10px;">
                   <strong>Cadre / Client :</strong> ${p.client}
                 </p>
-                <h4 class="modal-section-h" style="margin-top:4px;">Contexte &amp; enjeu</h4>
+                <h4 class="modal-section-h" style="margin-top:4px;">Contexte &amp; objectifs</h4>
                 <p style="font-size:0.92rem;">${p.context}</p>
 
                 <h4 class="modal-section-h">Mon rôle</h4>
@@ -347,6 +517,8 @@
                 </div>
               </div>
             </div>
+
+            ${renderDataBoardHtml(p.dataBoard)}
 
             <div class="project-actions">
               <a href="${p.deliverableUrl}" ${p.externalLink ? 'target="_blank" rel="noopener noreferrer"' : 'download'} class="btn-pill btn-pill-green">
@@ -368,15 +540,13 @@
       const panel = $('.project-accordion-panel', item);
       btn.addEventListener('click', () => {
         const wasOpen = item.classList.contains('is-open');
-        $$('.project-accordion-item', grid).forEach((other) => {
-          other.classList.remove('is-open');
-          $('.project-accordion-trigger', other).setAttribute('aria-expanded', 'false');
-          $('.project-accordion-panel', other).style.maxHeight = '0px';
-        });
-        if (!wasOpen) {
-          item.classList.add('is-open');
-          btn.setAttribute('aria-expanded', 'true');
-          panel.style.maxHeight = `${panel.scrollHeight + 40}px`;
+        if (wasOpen) {
+          item.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+          panel.style.maxHeight = '0px';
+          $$('.lifecycle-step').forEach((s) => s.classList.remove('is-active'));
+        } else {
+          openProjectAccordionBySlug(item.dataset.projectSlug, false);
         }
       });
     });
@@ -851,6 +1021,7 @@
       renderServices(siteData.services);
       renderAbout(siteData.about);
       renderTools(siteData.tools);
+      renderProjectRoadmap();
       renderProjectFilters();
       renderProjects();
       renderJourney(siteData.education, siteData.experience, siteData.certifications, siteData.languages);
