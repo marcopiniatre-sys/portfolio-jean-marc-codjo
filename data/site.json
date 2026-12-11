@@ -8,7 +8,7 @@
     "cvFiles": {
       "fr": {
         "label": "FR",
-        "path": "public/cv/CV-Jean-Marc-CODJO.pdf?v=10",
+        "path": "public/cv/CV-Jean-Marc-CODJO.pdf?v=11",
         "filename": "CV-Jean-Marc-CODJO.pdf"
       },
       "en": null
@@ -51,7 +51,7 @@
     "titleHighlight": "Jean-Marc Codjo ?",
     "lead": "Je bâtis des stratégies marketing et communication 360° où chaque mot, chaque canal et chaque franc investi répondent à un objectif de croissance.",
     "paragraphs": [
-      "Tout commence par la maîtrise du langage. Formé aux <strong>Lettres Modernes</strong>, j'ai forgé mon exigence éditoriale sur le terrain du <strong>SEO</strong> et du <strong>copywriting orienté conversion</strong> entre la France et le Bénin. Très vite, une évidence s'est imposée : capter l'attention ne suffit pas, il faut structurer toute la chaîne de valeur. Après plus de trois ans à diriger la <strong>Communication et le Marketing</strong> d'entreprise et mon engagement dans le <strong>développement commercial B2B en cybersécurité</strong>, j'ai appris à relier la précision créative aux réalités financières des dirigeants.",
+      "Tout commence par la maîtrise du langage. Formé aux <strong>Lettres Modernes</strong>, j'ai forgé mon exigence éditoriale sur le terrain du <strong>SEO</strong> et du <strong>copywriting orienté conversion</strong> entre la France et le Bénin. Très vite, une évidence s'est imposée : capter l'attention ne suffit pas, il faut structurer toute la chaîne de valeur. Après plus de trois ans à diriger la <strong>Communication et le Marketing</strong> d'entreprise et mon rôle actuel de <strong>Chargé de Communication &amp; Marketing en cybersécurité B2B</strong>, j'ai appris à relier la précision créative aux réalités opérationnelles des dirigeants.",
       "Aujourd'hui <strong>Chef de Projet Marketing 360°</strong>, j'orchestre les projets de l'audit jusqu'au pilotage du ROI : plan d'action, budget, coordination d'équipes, acquisition digitale et <strong>stratégie de croissance et de monétisation YouTube</strong>, du positionnement éditorial au SEO vidéo et à la rétention d'audience. Mon engagement : transformer des enjeux complexes en décisions claires, exécutées avec rigueur et prouvées par les résultats."
     ],
     "pillars": [
@@ -69,7 +69,7 @@
     ],
     "stats": [
       { "value": "5+", "numeric": 5, "suffix": "+", "label": "Années d'expérience digitale", "placeholder": false },
-      { "value": "7+", "numeric": 7, "suffix": "+", "label": "Certifications internationales", "placeholder": false },
+      { "value": "9+", "numeric": 9, "suffix": "+", "label": "Certifications internationales", "placeholder": false },
       { "value": "4", "numeric": 4, "suffix": "", "label": "Langues parlées", "placeholder": false }
     ]
   },
@@ -163,10 +163,10 @@
   ],
   "education": [
     {
-      "period": "Août – Nov. 2026",
-      "title": "Parcours de spécialisation : Gestion de Projets Marketing 360°",
-      "institution": "OIF — Programme D-CLIC",
-      "details": "Spécialisation complète en pilotage stratégique et opérationnel : audit 360°, plateforme de marque, plan d'action QQOQCCP, rétro-planning Gantt, budgétisation, cahier des charges, Kanban/Trello, campagnes phygitales, relations publiques, KPIs (CPA, LTV), ROI et reporting exécutif."
+      "period": "Sept. – Nov. 2026",
+      "title": "Formation Professionnalisante : Gestion de Projet Marketing 360° (100h tutorées)",
+      "institution": "OIF — Programme D-CLIC (Code : j20nKfHJCF)",
+      "details": "Spécialisation complète en pilotage stratégique et opérationnel : audit 360°, plateforme de marque, plan d'action QQOQCCP, rétro-planning Gantt, budgétisation, cahier des charges, Kanban/Trello, campagnes phygitales, relations médias, KPIs (CPA, LTV), ROI et reporting exécutif."
     },
     {
       "period": "Juillet 2025",
@@ -178,9 +178,9 @@
   "experience": [
     {
       "period": "2025 – Présent",
-      "title": "Assistant Marketing & Développement Commercial",
+      "title": "Chargé de Communication & Marketing",
       "company": "Solutions Cybersécurité B2B — Bénin",
-      "details": "Prospection B2B, qualification des besoins, relation client, actions marketing opérationnelles, argumentaires et suivi du portefeuille ; certifié Sales Specialist Kaspersky Next EDR Foundations & Optimum."
+      "details": "Actions de communication institutionnelle et opérationnelle, création de supports de présentation et argumentaires adaptés aux décideurs, valorisation des solutions, relation client/partenaires et reporting des résultats (certifié Kaspersky Next EDR Foundations & Optimum)."
     },
     {
       "period": "Juin 2024 – Oct. 2025",
@@ -209,11 +209,35 @@
   ],
   "certifications": [
     {
-      "title": "Gestion de Projets Marketing 360°",
+      "title": "Attestation de Formation en Gestion de Projet Marketing 360° (100h)",
       "issuer": "OIF / Programme D-CLIC",
-      "date": "Nov. 2026",
+      "date": "Déc. 2026",
       "category": "Marketing 360°",
+      "code": "j20nKfHJCF",
+      "verifyUrl": ""
+    },
+    {
+      "title": "Compétences Digitales, Entrepreneuriales & Littératie Financière",
+      "issuer": "Union Africaine CIEFFA (#AfricaEducatesHer) & ImpacTHER",
+      "date": "Nov. 2026",
+      "category": "Digital & Inclusion",
       "code": "",
+      "verifyUrl": ""
+    },
+    {
+      "title": "AI for Africa's Future (3 certificats validés)",
+      "issuer": "World Bank Group, Microsoft Elevate & ImpactEra",
+      "date": "Oct. 2026",
+      "category": "Intelligence Artificielle",
+      "code": "",
+      "verifyUrl": ""
+    },
+    {
+      "title": "Sales Specialist : Kaspersky Next Optimum (S47.2) & EDR Foundations (S46.1)",
+      "issuer": "Kaspersky Certification",
+      "date": "Oct. 2026",
+      "category": "Cybersécurité B2B",
+      "code": "S47.2-231485 / S46.1-229592",
       "verifyUrl": ""
     },
     {
@@ -223,6 +247,14 @@
       "category": "Marketing Digital",
       "code": "JEOKZYIIGS8C",
       "verifyUrl": "https://coursera.org/verify/JEOKZYIIGS8C"
+    },
+    {
+      "title": "Microsoft Copilot (IA & Productivité)",
+      "issuer": "MTN Skills",
+      "date": "Août 2026",
+      "category": "Intelligence Artificielle",
+      "code": "",
+      "verifyUrl": ""
     },
     {
       "title": "Certificat en Marketing Digital",
@@ -238,30 +270,6 @@
       "date": "Fév. 2026",
       "category": "Marketing Digital",
       "code": "ssmaBmxw7N",
-      "verifyUrl": ""
-    },
-    {
-      "title": "AI for Africa's Future (3 certificats validés)",
-      "issuer": "World Bank Group, Microsoft Elevate & ImpactEra",
-      "date": "Oct. 2026",
-      "category": "Intelligence Artificielle",
-      "code": "",
-      "verifyUrl": ""
-    },
-    {
-      "title": "Microsoft Copilot (IA & Productivité)",
-      "issuer": "MTN Skills",
-      "date": "Août 2026",
-      "category": "Intelligence Artificielle",
-      "code": "",
-      "verifyUrl": ""
-    },
-    {
-      "title": "Sales Specialist : Kaspersky Next Optimum (S47.2) & EDR Foundations (S46.1)",
-      "issuer": "Kaspersky Certification",
-      "date": "Oct. 2026",
-      "category": "Cybersécurité B2B",
-      "code": "S47.2-231485 / S46.1-229592",
       "verifyUrl": ""
     },
     {
