@@ -8,7 +8,7 @@
     "cvFiles": {
       "fr": {
         "label": "FR",
-        "path": "public/cv/CV-Jean-Marc-CODJO.pdf?v=12",
+        "path": "public/cv/CV-Jean-Marc-CODJO.pdf?v=13",
         "filename": "CV-Jean-Marc-CODJO.pdf"
       },
       "en": null
@@ -169,8 +169,8 @@
       "details": "Spécialisation complète en pilotage stratégique et opérationnel : audit 360°, plateforme de marque, plan d'action QQOQCCP, rétro-planning Gantt, budgétisation, cahier des charges, Kanban/Trello, campagnes phygitales, relations médias, KPIs (CPA, LTV), ROI et reporting exécutif."
     },
     {
-      "period": "Juillet 2025",
-      "title": "Licence (LMD) en Lettres Modernes — Mention Très Bien",
+      "period": "Juillet 2020",
+      "title": "Licence (LMD) en Lettres Modernes — Mention Assez Bien",
       "institution": "Université d'Abomey-Calavi (FLLAC), Bénin",
       "details": "Rédaction stratégique, analyse de discours, storytelling et communication écrite."
     }
@@ -283,9 +283,9 @@
   ],
   "languages": [
     { "name": "Français", "level": "C2 — Natif / Excellent" },
-    { "name": "Anglais", "level": "Professionnel / Intermédiaire" },
     { "name": "Fon", "level": "Courant" },
-    { "name": "Mina", "level": "Courant" }
+    { "name": "Mina", "level": "Courant" },
+    { "name": "Anglais", "level": "Notions / En apprentissage" }
   ],
   "method": [
     {
